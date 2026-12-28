@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FAF6EE</color>
+    <color name="calibre_brown">#5C2C06</color>
+    <color name="calibre_gold">#D99B26</color>
+    <color name="calibre_slate">#4E6B73</color>
+    <color name="calibre_parchment">#FAF6EE</color>
+    <color name="calibre_ink">#1F1B16</color>
+</resources>

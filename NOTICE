@@ -1,0 +1,14 @@
+Calibre Android — Attribution & Licensing Notice
+=================================================
+
+Calibre Android is an Android application inspired by and compatible with calibre
+(https://github.com/kovidgoyal/calibre) by Kovid Goyal.
+
+Original Assets Reused from kovidgoyal/calibre (GNU GPLv3):
+- App Logo: `resources/images/favicon-512.png` and `resources/images/calibre.svg`
+  (converted into Android adaptive/legacy launcher icons and in-app/server branding)
+- SQLite `metadata.db` Schema Structure: compatible with calibre schema v28
+  (`application_id = 0x63616c69`).
+
+Source: https://github.com/kovidgoyal/calibre
+License: GNU General Public License v3.0 (GPLv3)

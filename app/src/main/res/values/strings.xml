@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calibre Android</string>
+    <string name="content_server_channel_name">Calibre Content Server</string>
+    <string name="content_server_channel_desc">Shows when the built-in Calibre OPDS and Web Content Server is running.</string>
+</resources>

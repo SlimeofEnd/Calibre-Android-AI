@@ -1,0 +1,4 @@
+-keep class com.calibre.android.data.model.** { *; }
+-keep class com.calibre.android.core.plugins.** { *; }
+-dontwarn org.jsoup.**
+-dontwarn fi.iki.elonen.**

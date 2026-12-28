@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="library_files" path="calibre_library/" />
+    <files-path name="exports" path="exports/" />
+    <cache-path name="cache" path="." />
+</paths>
